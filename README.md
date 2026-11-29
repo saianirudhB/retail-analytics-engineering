@@ -63,4 +63,4 @@ docs/                      data model, data dictionary and metric definitions
 Code is MIT. The Olist dataset is CC BY-NC-SA 4.0 and is not included in this repo.
 
 Saianirudh Boorla
-[LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla/)
+[LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla-17a110142/)
